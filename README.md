@@ -12,11 +12,11 @@ x install benthos
 
 ## Code insight
 
-Total: **157,080** lines of code across **882** files in the top 5 languages.
+Total: **161,661** lines of code across **898** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 155,788 | 12,931 | 26,380 | 841 |
+| Go | 160,369 | 13,591 | 26,998 | 857 |
 | Yaml | 1,132 | 5 | 107 | 38 |
 | Rust | 54 | 4 | 19 | 1 |
 | Html | 43 | 0 | 1 | 1 |
@@ -33,18 +33,18 @@ Total: **157,080** lines of code across **882** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 335 · **Open PRs**: 38 · **Closed issues**: 24 · **Open issues**: 61 · **Commits**: 5488
+- **Releases**: 0 · **Merged PRs**: 337 · **Open PRs**: 38 · **Closed issues**: 24 · **Open issues**: 61 · **Commits**: 5490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 7 | 10 | 1 | 3 | 10 |
-| last60d | 2026-10-03 | 0 | 32 | 13 | 1 | 4 | 32 |
-| 90d | 2026-09-03 | 0 | 41 | 17 | 1 | 6 | 42 |
-| last180d | 2026-06-05 | 0 | 70 | 23 | 1 | 8 | 75 |
-| 360d | 2025-12-07 | 0 | 148 | 26 | 3 | 14 | 166 |
-| last720d | 2024-12-12 | 0 | 260 | 29 | 12 | 39 | 330 |
+| 30d | 2026-11-04 | 0 | 9 | 9 | 0 | 3 | 0 |
+| last60d | 2026-10-05 | 0 | 32 | 13 | 1 | 4 | 0 |
+| 90d | 2026-09-05 | 0 | 41 | 17 | 1 | 6 | 0 |
+| last180d | 2026-06-07 | 0 | 72 | 23 | 1 | 8 | 0 |
+| 360d | 2025-12-09 | 0 | 144 | 26 | 3 | 14 | 0 |
+| last720d | 2024-12-14 | 0 | 261 | 29 | 12 | 39 | 332 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:09:43Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:29:58Z._
