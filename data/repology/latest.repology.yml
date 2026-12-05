@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: benthos
+  visiblename: benthos
+  version: 4.57.1
+  origversion: null
+  status: outdated
+  summary: Fancy stream processing made operationally mundane
+  maintainers:
+    - mark.sagikazar@gmail.com
+  licenses:
+    - MIT
 - repo: homebrew
   srcname: benthos
   visiblename: benthos
@@ -45,10 +56,10 @@
     - mark.sagikazar@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
+- repo: nix_stable_26_05
   srcname: benthos
   visiblename: benthos
-  version: 4.57.1
+  version: 4.63.1
   origversion: null
   status: outdated
   summary: Fancy stream processing made operationally mundane
@@ -56,10 +67,10 @@
     - mark.sagikazar@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: benthos
   visiblename: benthos
-  version: 4.63.1
+  version: 4.84.0
   origversion: null
   status: outdated
   summary: Fancy stream processing made operationally mundane
