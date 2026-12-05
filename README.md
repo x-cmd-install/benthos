@@ -12,11 +12,11 @@ x install benthos
 
 ## Code insight
 
-Total: **161,661** lines of code across **898** files in the top 5 languages.
+Total: **161,935** lines of code across **899** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 160,369 | 13,591 | 26,998 | 857 |
+| Go | 160,643 | 13,624 | 27,043 | 858 |
 | Yaml | 1,132 | 5 | 107 | 38 |
 | Rust | 54 | 4 | 19 | 1 |
 | Html | 43 | 0 | 1 | 1 |
@@ -33,18 +33,27 @@ Total: **161,661** lines of code across **898** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 337 · **Open PRs**: 38 · **Closed issues**: 24 · **Open issues**: 61 · **Commits**: 5490
+- **Releases**: 0 · **Merged PRs**: 339 · **Open PRs**: 38 · **Closed issues**: 24 · **Open issues**: 61 · **Commits**: 5492
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 9 | 9 | 0 | 3 | 0 |
-| last60d | 2026-10-05 | 0 | 32 | 13 | 1 | 4 | 0 |
-| 90d | 2026-09-05 | 0 | 41 | 17 | 1 | 6 | 0 |
-| last180d | 2026-06-07 | 0 | 72 | 23 | 1 | 8 | 0 |
-| 360d | 2025-12-09 | 0 | 144 | 26 | 3 | 14 | 0 |
-| last720d | 2024-12-14 | 0 | 261 | 29 | 12 | 39 | 332 |
+| 30d | 2026-11-05 | 0 | 11 | 9 | 0 | 3 | 14 |
+| last60d | 2026-10-06 | 0 | 34 | 13 | 1 | 4 | 36 |
+| 90d | 2026-09-06 | 0 | 43 | 17 | 1 | 6 | 46 |
+| last180d | 2026-06-08 | 0 | 74 | 23 | 1 | 8 | 79 |
+| 360d | 2025-12-10 | 0 | 146 | 26 | 3 | 14 | 170 |
+| last720d | 2024-12-15 | 0 | 263 | 29 | 12 | 39 | 333 |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/benthos). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.85.0` | ✅ latest |
+| Nix unstable | `4.84.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -55,4 +64,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:29:58Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:15:03Z._
