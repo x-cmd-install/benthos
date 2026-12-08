@@ -29,31 +29,22 @@ Total: **161,935** lines of code across **899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 584 · **Forks**: 129 · **Open issues**: 85 · **Contributors**: 47
+- **Stars**: 584 · **Forks**: 130 · **Open issues**: 85 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 339 · **Open PRs**: 38 · **Closed issues**: 24 · **Open issues**: 61 · **Commits**: 5492
+- **Releases**: 0 · **Merged PRs**: 340 · **Open PRs**: 40 · **Closed issues**: 24 · **Open issues**: 61 · **Commits**: 5493
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 11 | 8 | 0 | 3 | 14 |
-| last60d | 2026-10-07 | 0 | 32 | 13 | 1 | 4 | 36 |
-| 90d | 2026-09-07 | 0 | 42 | 17 | 1 | 6 | 46 |
-| last180d | 2026-06-09 | 0 | 74 | 23 | 1 | 8 | 79 |
-| 360d | 2025-12-11 | 0 | 146 | 26 | 3 | 14 | 170 |
-| last720d | 2024-12-16 | 0 | 263 | 29 | 12 | 39 | 333 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/benthos). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.85.0` | ✅ latest |
-| Nix unstable | `4.84.0` | ⚠️ outdated |
+| 30d | 2026-11-08 | 0 | 12 | 10 | 0 | 3 | 12 |
+| last60d | 2026-10-09 | 0 | 31 | 15 | 1 | 4 | 32 |
+| 90d | 2026-09-09 | 0 | 42 | 19 | 1 | 6 | 41 |
+| last180d | 2026-06-11 | 0 | 74 | 25 | 1 | 8 | 79 |
+| 360d | 2025-12-13 | 0 | 147 | 28 | 3 | 14 | 170 |
+| last720d | 2024-12-18 | 0 | 264 | 31 | 12 | 39 | 334 |
 
 ## Improve this data
 
@@ -64,4 +55,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:50:55Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:04:16Z._
