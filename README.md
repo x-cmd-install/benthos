@@ -39,12 +39,12 @@ Total: **161,935** lines of code across **899** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 10 | 9 | 0 | 2 | 12 |
-| last60d | 2026-10-13 | 0 | 27 | 15 | 1 | 4 | 32 |
-| 90d | 2026-09-13 | 0 | 41 | 19 | 1 | 4 | 41 |
-| last180d | 2026-06-15 | 0 | 73 | 26 | 1 | 8 | 79 |
-| 360d | 2025-12-17 | 0 | 147 | 29 | 3 | 14 | 170 |
-| last720d | 2024-12-22 | 0 | 263 | 32 | 11 | 39 | 329 |
+| 30d | 2026-11-13 | 0 | 10 | 9 | 0 | 2 | 7 |
+| last60d | 2026-10-14 | 0 | 26 | 15 | 1 | 4 | 29 |
+| 90d | 2026-09-14 | 0 | 41 | 19 | 1 | 4 | 40 |
+| last180d | 2026-06-16 | 0 | 73 | 26 | 1 | 8 | 72 |
+| 360d | 2025-12-18 | 0 | 146 | 29 | 3 | 13 | 169 |
+| last720d | 2024-12-23 | 0 | 263 | 32 | 11 | 39 | 329 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:41:41Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:59:50Z._
