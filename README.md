@@ -12,11 +12,11 @@ x install benthos
 
 ## Code insight
 
-Total: **161,935** lines of code across **899** files in the top 5 languages.
+Total: **162,532** lines of code across **899** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 160,643 | 13,624 | 27,043 | 858 |
+| Go | 161,240 | 13,692 | 27,129 | 858 |
 | Yaml | 1,132 | 5 | 107 | 38 |
 | Rust | 54 | 4 | 19 | 1 |
 | Html | 43 | 0 | 1 | 1 |
@@ -29,22 +29,22 @@ Total: **161,935** lines of code across **899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 586 · **Forks**: 130 · **Open issues**: 86 · **Contributors**: 47
+- **Stars**: 586 · **Forks**: 131 · **Open issues**: 86 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 340 · **Open PRs**: 42 · **Closed issues**: 24 · **Open issues**: 62 · **Commits**: 5493
+- **Releases**: 0 · **Merged PRs**: 341 · **Open PRs**: 42 · **Closed issues**: 24 · **Open issues**: 62 · **Commits**: 5494
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 6 | 9 | 0 | 2 | 7 |
-| last60d | 2026-10-18 | 0 | 23 | 15 | 1 | 5 | 29 |
-| 90d | 2026-09-18 | 0 | 40 | 20 | 1 | 5 | 40 |
-| last180d | 2026-06-20 | 0 | 72 | 27 | 1 | 9 | 72 |
-| 360d | 2025-12-22 | 0 | 146 | 30 | 3 | 14 | 169 |
-| last720d | 2024-12-27 | 0 | 262 | 33 | 11 | 39 | 329 |
+| 30d | 2026-11-18 | 0 | 7 | 9 | 0 | 2 | 8 |
+| last60d | 2026-10-19 | 0 | 23 | 15 | 1 | 5 | 30 |
+| 90d | 2026-09-19 | 0 | 41 | 19 | 1 | 5 | 41 |
+| last180d | 2026-06-21 | 0 | 73 | 27 | 1 | 9 | 73 |
+| 360d | 2025-12-23 | 0 | 147 | 30 | 3 | 14 | 170 |
+| last720d | 2024-12-28 | 0 | 263 | 33 | 11 | 39 | 329 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:47:42Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:38:30Z._
