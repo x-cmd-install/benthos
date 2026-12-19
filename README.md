@@ -29,22 +29,22 @@ Total: **162,532** lines of code across **899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 586 · **Forks**: 131 · **Open issues**: 86 · **Contributors**: 47
+- **Stars**: 586 · **Forks**: 133 · **Open issues**: 87 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 341 · **Open PRs**: 42 · **Closed issues**: 24 · **Open issues**: 62 · **Commits**: 5494
+- **Releases**: 0 · **Merged PRs**: 341 · **Open PRs**: 42 · **Closed issues**: 24 · **Open issues**: 63 · **Commits**: 5494
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 7 | 9 | 0 | 2 | 8 |
-| last60d | 2026-10-19 | 0 | 23 | 15 | 1 | 5 | 30 |
-| 90d | 2026-09-19 | 0 | 41 | 19 | 1 | 5 | 41 |
-| last180d | 2026-06-21 | 0 | 73 | 27 | 1 | 9 | 73 |
-| 360d | 2025-12-23 | 0 | 147 | 30 | 3 | 14 | 170 |
-| last720d | 2024-12-28 | 0 | 263 | 33 | 11 | 39 | 329 |
+| 30d | 2026-11-19 | 0 | 7 | 9 | 0 | 3 | 8 |
+| last60d | 2026-10-20 | 0 | 23 | 15 | 1 | 6 | 30 |
+| 90d | 2026-09-20 | 0 | 41 | 19 | 1 | 6 | 41 |
+| last180d | 2026-06-22 | 0 | 71 | 27 | 1 | 10 | 73 |
+| 360d | 2025-12-24 | 0 | 147 | 30 | 3 | 15 | 170 |
+| last720d | 2024-12-29 | 0 | 263 | 33 | 11 | 40 | 329 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:38:30Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:28:59Z._
