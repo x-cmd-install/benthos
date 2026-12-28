@@ -39,12 +39,21 @@ Total: **162,532** lines of code across **899** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 6 | 8 | 0 | 3 | 4 |
-| last60d | 2026-10-28 | 0 | 13 | 15 | 1 | 6 | 17 |
-| 90d | 2026-09-28 | 0 | 38 | 17 | 1 | 6 | 38 |
-| last180d | 2026-06-30 | 0 | 69 | 27 | 1 | 10 | 69 |
-| 360d | 2026-01-01 | 0 | 147 | 30 | 3 | 15 | 170 |
-| last720d | 2025-01-06 | 0 | 261 | 33 | 11 | 40 | 328 |
+| 30d | 2026-11-28 | 0 | 6 | 8 | 0 | 3 | 4 |
+| last60d | 2026-10-29 | 0 | 13 | 15 | 1 | 6 | 17 |
+| 90d | 2026-09-29 | 0 | 38 | 17 | 1 | 6 | 38 |
+| last180d | 2026-07-01 | 0 | 69 | 27 | 1 | 10 | 69 |
+| 360d | 2026-01-02 | 0 | 147 | 30 | 3 | 15 | 170 |
+| last720d | 2025-01-07 | 0 | 261 | 33 | 11 | 40 | 328 |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/benthos). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.86.0` | ✅ latest |
+| Nix unstable | `4.84.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -55,4 +64,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:01:42Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:58:03Z._
