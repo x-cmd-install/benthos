@@ -29,7 +29,7 @@ Total: **162,532** lines of code across **899** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 585 · **Forks**: 134 · **Open issues**: 87 · **Contributors**: 47
+- **Stars**: 585 · **Forks**: 135 · **Open issues**: 87 · **Contributors**: 47
 
 ## Totals (cumulative)
 
@@ -39,21 +39,12 @@ Total: **162,532** lines of code across **899** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 6 | 5 | 0 | 3 | 4 |
-| last60d | 2026-10-31 | 0 | 13 | 14 | 1 | 5 | 17 |
-| 90d | 2026-10-01 | 0 | 38 | 17 | 1 | 6 | 38 |
-| last180d | 2026-07-03 | 0 | 69 | 27 | 1 | 10 | 69 |
-| 360d | 2026-01-04 | 0 | 147 | 30 | 3 | 15 | 170 |
-| last720d | 2025-01-09 | 0 | 259 | 33 | 11 | 40 | 325 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/benthos). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.86.0` | ✅ latest |
-| Nix unstable | `4.84.0` | ⚠️ outdated |
+| 30d | 2026-12-01 | 0 | 6 | 5 | 0 | 2 | 4 |
+| last60d | 2026-11-01 | 0 | 13 | 14 | 1 | 5 | 17 |
+| 90d | 2026-10-02 | 0 | 38 | 17 | 1 | 6 | 38 |
+| last180d | 2026-07-04 | 0 | 69 | 27 | 1 | 10 | 69 |
+| 360d | 2026-01-05 | 0 | 147 | 30 | 3 | 15 | 170 |
+| last720d | 2025-01-10 | 0 | 259 | 33 | 11 | 40 | 320 |
 
 ## Improve this data
 
@@ -64,4 +55,4 @@ Install metadata for benthos lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:50:35Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:51:50Z._
